@@ -1,5 +1,9 @@
 # Flutter App Flavors
 
+[![CI](https://github.com/BobanBaby/Flutter-App-Flavors/actions/workflows/ci.yml/badge.svg)](https://github.com/BobanBaby/Flutter-App-Flavors/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter)](https://flutter.dev)
+
 A clean, modern example of **Flutter App Flavors** (`dev` and `prod`) with full native **Android** and **iOS** configuration, compile-time environment injection via `--dart-define-from-file`, and side-by-side app installation support.
 
 ## Features
