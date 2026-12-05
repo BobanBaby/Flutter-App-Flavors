@@ -1,6 +1,6 @@
-import 'environment .dart';
+import 'flavor.dart';
 import 'main_common.dart';
 
-Future<void> main() async {
-  await mainCommon(Environment.prod);
+void main() {
+  mainCommon(Flavor.prod);
 }

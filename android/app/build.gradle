@@ -46,6 +46,20 @@ android {
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    flavorDimensions "default"
+    productFlavors {
+        dev {
+            dimension "default"
+            applicationIdSuffix ".dev"
+            versionNameSuffix "-dev"
+            resValue "string", "app_name", "App Flavors Dev"
+        }
+        prod {
+            dimension "default"
+            resValue "string", "app_name", "App Flavors"
+        }
+    }
+
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.

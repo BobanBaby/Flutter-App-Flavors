@@ -1,30 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import 'app_config.dart';
 import 'app_widget.dart';
-import 'config_reader.dart';
-import 'environment .dart';
+import 'flavor.dart';
 
-Future<void> mainCommon(String env) async {
-  // Always call this if the main method is asynchronous
+void mainCommon(Flavor flavor) {
   WidgetsFlutterBinding.ensureInitialized();
-  // Load the JSON config into memory
-  await ConfigReader.initialize(env);
-
-  Color primaryColor;
-  switch (env) {
-    case Environment.dev:
-      primaryColor = Colors.red;
-      break;
-    case Environment.prod:
-      primaryColor = Colors.blue;
-      break;
-  }
+  final config = AppConfig.fromFlavor(flavor);
 
   runApp(
-    Provider.value(
-      value: primaryColor,
-      child: MyApp(),
+    Provider<AppConfig>.value(
+      value: config,
+      child: const MyApp(),
     ),
   );
 }

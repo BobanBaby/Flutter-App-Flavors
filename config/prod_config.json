@@ -1,3 +1,6 @@
 {
-    "message": "This is from Production"
+  "FLAVOR": "prod",
+  "APP_NAME": "App Flavors",
+  "MESSAGE": "This is from Production",
+  "API_BASE_URL": "https://api.example.com"
 }
